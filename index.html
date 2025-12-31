@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sachin VIP Panel</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="lock">
+  <h2>VIP ACCESS</h2>
+  <input id="key" placeholder="Enter Key">
+  <button onclick="unlock()">ENTER</button>
+  <p>KEY : VIP001@</p>
+</div>
+
+<div id="panel">
+  
+  <h1 class="title">SACHIN VIP</h1>
+
+  <div class="roundBox">
+    <span id="round"></span>
+    <span id="timer"></span>
+  </div>
+
+  <div id="resultBox">
+     <span id="number">--</span>
+     <span id="colorText"></span>
+  </div>
+
+  <h3>HISTORY (Last 50)</h3>
+  <div id="history"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
